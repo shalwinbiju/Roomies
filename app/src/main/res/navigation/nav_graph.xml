@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <!-- Splash Screen -->
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.example.roomies.ui.splash.SplashFragment"
+        android:label="Splash"
+        tools:layout="@layout/fragment_splash">
+        <action
+            android:id="@+id/action_splash_to_login"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_splash_to_adminDashboard"
+            app:destination="@id/adminDashboardFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_splash_to_studentDashboard"
+            app:destination="@id/studentDashboardFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Authentication -->
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.roomies.ui.auth.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_login_to_forgotPassword"
+            app:destination="@id/forgotPasswordFragment" />
+        <action
+            android:id="@+id/action_login_to_adminDashboard"
+            app:destination="@id/adminDashboardFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_login_to_studentDashboard"
+            app:destination="@id/studentDashboardFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/forgotPasswordFragment"
+        android:name="com.example.roomies.ui.auth.ForgotPasswordFragment"
+        android:label="Forgot Password"
+        tools:layout="@layout/fragment_forgot_password" />
+
+    <!-- Admin Dashboard -->
+    <fragment
+        android:id="@+id/adminDashboardFragment"
+        android:name="com.example.roomies.ui.admin.dashboard.AdminDashboardFragment"
+        android:label="Admin Dashboard"
+        tools:layout="@layout/fragment_admin_dashboard">
+        <action
+            android:id="@+id/action_admin_to_studentList"
+            app:destination="@id/studentListFragment" />
+        <action
+            android:id="@+id/action_admin_to_roomList"
+            app:destination="@id/roomListFragment" />
+        <action
+            android:id="@+id/action_admin_to_attendance"
+            app:destination="@id/attendanceFragment" />
+        <action
+            android:id="@+id/action_admin_to_fines"
+            app:destination="@id/fineListFragment" />
+        <action
+            android:id="@+id/action_admin_to_complaints"
+            app:destination="@id/complaintListFragment" />
+        <action
+            android:id="@+id/action_admin_to_resources"
+            app:destination="@id/resourceListFragment" />
+        <action
+            android:id="@+id/action_admin_to_announcements"
+            app:destination="@id/announcementsFragment" />
+        <action
+            android:id="@+id/action_admin_to_reports"
+            app:destination="@id/reportsFragment" />
+    </fragment>
+
+    <!-- Student Dashboard -->
+    <fragment
+        android:id="@+id/studentDashboardFragment"
+        android:name="com.example.roomies.ui.student.dashboard.StudentDashboardFragment"
+        android:label="Student Dashboard"
+        tools:layout="@layout/fragment_student_dashboard">
+        <action
+            android:id="@+id/action_student_to_roomDetail"
+            app:destination="@id/roomDetailFragment" />
+        <action
+            android:id="@+id/action_student_to_attendanceHistory"
+            app:destination="@id/attendanceHistoryFragment" />
+        <action
+            android:id="@+id/action_student_to_fines"
+            app:destination="@id/fineListFragment" />
+        <action
+            android:id="@+id/action_student_to_complaints"
+            app:destination="@id/complaintListFragment" />
+        <action
+            android:id="@+id/action_student_to_announcements"
+            app:destination="@id/announcementsFragment" />
+        <action
+            android:id="@+id/action_student_to_resources"
+            app:destination="@id/resourceListFragment" />
+    </fragment>
+
+    <!-- Student Management -->
+    <fragment
+        android:id="@+id/studentListFragment"
+        android:name="com.example.roomies.ui.admin.student.StudentListFragment"
+        android:label="Student List"
+        tools:layout="@layout/fragment_student_list">
+        <action
+            android:id="@+id/action_studentList_to_detail"
+            app:destination="@id/studentDetailFragment" />
+        <action
+            android:id="@+id/action_studentList_to_addEdit"
+            app:destination="@id/addEditStudentFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/studentDetailFragment"
+        android:name="com.example.roomies.ui.admin.student.StudentDetailFragment"
+        android:label="Student Details"
+        tools:layout="@layout/fragment_student_detail">
+        <action
+            android:id="@+id/action_detail_to_addEdit"
+            app:destination="@id/addEditStudentFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditStudentFragment"
+        android:name="com.example.roomies.ui.admin.student.AddEditStudentFragment"
+        android:label="Manage Student"
+        tools:layout="@layout/fragment_add_edit_student" />
+
+    <!-- Room Management -->
+    <fragment
+        android:id="@+id/roomListFragment"
+        android:name="com.example.roomies.ui.admin.room.RoomListFragment"
+        android:label="Room List"
+        tools:layout="@layout/fragment_room_list">
+        <action
+            android:id="@+id/action_roomList_to_detail"
+            app:destination="@id/roomDetailFragment" />
+        <action
+            android:id="@+id/action_roomList_to_allocate"
+            app:destination="@id/allocateRoomFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/roomDetailFragment"
+        android:name="com.example.roomies.ui.admin.room.RoomDetailFragment"
+        android:label="Room Details"
+        tools:layout="@layout/fragment_room_detail" />
+
+    <fragment
+        android:id="@+id/allocateRoomFragment"
+        android:name="com.example.roomies.ui.admin.room.AllocateRoomFragment"
+        android:label="Allocate Room"
+        tools:layout="@layout/fragment_allocate_room" />
+
+    <!-- Attendance -->
+    <fragment
+        android:id="@+id/attendanceFragment"
+        android:name="com.example.roomies.ui.attendance.AttendanceFragment"
+        android:label="Attendance"
+        tools:layout="@layout/fragment_attendance" />
+
+    <fragment
+        android:id="@+id/attendanceHistoryFragment"
+        android:name="com.example.roomies.ui.attendance.AttendanceHistoryFragment"
+        android:label="Attendance History"
+        tools:layout="@layout/fragment_attendance_history" />
+
+    <!-- Fines -->
+    <fragment
+        android:id="@+id/fineListFragment"
+        android:name="com.example.roomies.ui.fine.FineListFragment"
+        android:label="Fines"
+        tools:layout="@layout/fragment_fine_list" />
+
+    <!-- Complaints -->
+    <fragment
+        android:id="@+id/complaintListFragment"
+        android:name="com.example.roomies.ui.complaint.ComplaintListFragment"
+        android:label="Complaints"
+        tools:layout="@layout/fragment_complaint_list">
+        <action
+            android:id="@+id/action_complaints_to_detail"
+            app:destination="@id/complaintDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/complaintDetailFragment"
+        android:name="com.example.roomies.ui.complaint.ComplaintDetailFragment"
+        android:label="Complaint Details"
+        tools:layout="@layout/fragment_complaint_detail" />
+
+    <!-- Resources -->
+    <fragment
+        android:id="@+id/resourceListFragment"
+        android:name="com.example.roomies.ui.resource.ResourceListFragment"
+        android:label="Resources"
+        tools:layout="@layout/fragment_resource_list" />
+
+    <!-- Announcements -->
+    <fragment
+        android:id="@+id/announcementsFragment"
+        android:name="com.example.roomies.ui.announcement.AnnouncementsFragment"
+        android:label="Announcements"
+        tools:layout="@layout/fragment_announcements" />
+
+    <!-- Reports -->
+    <fragment
+        android:id="@+id/reportsFragment"
+        android:name="com.example.roomies.ui.admin.reports.ReportsFragment"
+        android:label="Reports"
+        tools:layout="@layout/fragment_reports" />
+
+    <!-- Global profile, settings, about, help (Accessible from drawer/settings) -->
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.roomies.ui.profile.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.roomies.ui.settings.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="com.example.roomies.ui.settings.AboutFragment"
+        android:label="About"
+        tools:layout="@layout/fragment_about" />
+
+    <fragment
+        android:id="@+id/helpFragment"
+        android:name="com.example.roomies.ui.settings.HelpFragment"
+        android:label="Help"
+        tools:layout="@layout/fragment_help" />
+
+</navigation>

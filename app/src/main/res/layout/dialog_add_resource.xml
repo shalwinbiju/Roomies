@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/etResourceName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Resource Name (e.g. Projector)"
+        android:inputType="text"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/etResourceDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Description (e.g. EPSON Full HD)"
+        android:inputType="text"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/etResourceQty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Total Quantity"
+        android:inputType="number" />
+
+</LinearLayout>

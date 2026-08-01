@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- Category selector -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Category"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:layout_marginBottom="6dp" />
+
+    <Spinner
+        android:id="@+id/spinnerDialogComplaintCategory"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@color/grey_light"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Title input -->
+    <EditText
+        android:id="@+id/etDialogComplaintTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Complaint Title (e.g. Wi-Fi down)"
+        android:inputType="text"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Description input -->
+    <EditText
+        android:id="@+id/etDialogComplaintDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Explain the issue in detail..."
+        android:inputType="textMultiLine"
+        android:gravity="top"
+        android:minLines="3" />
+
+</LinearLayout>

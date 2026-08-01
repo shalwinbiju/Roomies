@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.Roomies" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorAccent" tools:ignore="ColorIsMainProjectThemeAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="colorSurface">@color/card_bg</item>
+        <item name="colorOnSurface">@color/black</item>
+        
+        <!-- Rounded components styles -->
+        <item name="materialCardViewStyle">@style/Widget.Roomies.Card</item>
+        <item name="materialButtonStyle">@style/Widget.Roomies.Button</item>
+    </style>
+
+    <!-- Custom Card Style: Rounded 16dp -->
+    <style name="Widget.Roomies.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardBackgroundColor">@color/card_bg</item>
+    </style>
+
+    <!-- Custom Button Style: Rounded 12dp -->
+    <style name="Widget.Roomies.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">12dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+</resources>

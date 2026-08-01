@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/etDialogRoomNo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Room Number (e.g. A101)"
+        android:inputType="text"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/etDialogBlock"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Block Name (e.g. Block A)"
+        android:inputType="text"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/etDialogFloor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Floor (e.g. 1)"
+        android:inputType="number"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/etDialogCapacity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Bed Capacity (e.g. 4)"
+        android:inputType="number"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/etDialogFacilities"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Facilities (comma-separated, e.g. Wi-Fi, AC)"
+        android:inputType="text" />
+
+</LinearLayout>

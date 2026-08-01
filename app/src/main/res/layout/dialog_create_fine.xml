@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- Student Email Selector/Text -->
+    <EditText
+        android:id="@+id/etFineStudentEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Student Email"
+        android:inputType="textEmailAddress"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Fine Type Spinner or Text -->
+    <Spinner
+        android:id="@+id/spinnerFineType"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@color/grey_light"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Amount Input -->
+    <EditText
+        android:id="@+id/etFineAmount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Fine Amount (₹)"
+        android:inputType="numberDecimal"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Description -->
+    <EditText
+        android:id="@+id/etFineDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Reason / Description"
+        android:inputType="text" />
+
+</LinearLayout>

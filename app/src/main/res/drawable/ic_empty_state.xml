@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Outer grey box outline -->
+    <path
+        android:strokeColor="#CAC4D0"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M24,24 L96,24 L96,96 L24,96 Z" />
+    <!-- Folder tabs -->
+    <path
+        android:fillColor="#E7E0EC"
+        android:pathData="M24,24 L48,24 L56,36 L96,36 L96,24 Z" />
+    <!-- Magnifying glass looking inside the empty box -->
+    <path
+        android:strokeColor="#49454F"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M60,60 m-12,0 a12,12 0 1,1 24,0 a12,12 0 1,1 -24,0 M68,68 L84,84" />
+</vector>

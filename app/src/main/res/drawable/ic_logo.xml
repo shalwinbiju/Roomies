@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+    <!-- Outer green rounded card -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M32,16 L96,16 A16,16 0 0 1 112,32 L112,96 A16,16 0 0 1 96,112 L32,112 A16,16 0 0 1 16,96 L16,32 A16,16 0 0 1 32,16 Z" />
+    <!-- White House Outline -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,36 L36,60 L44,60 L44,92 L58,92 L58,74 L70,74 L70,92 L84,92 L84,60 L92,60 Z" />
+    <!-- Roof accent green -->
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M64,44 L44,60 L52,60 L64,49 L76,60 L84,60 Z" />
+    <!-- Key shape representing allocation / security -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,82 A6,6 0 1 1 60,81.99 Z M62,86 L62,94 L66,94 L66,90 L68,90 L68,88 L66,88 L66,86 Z" />
+</vector>

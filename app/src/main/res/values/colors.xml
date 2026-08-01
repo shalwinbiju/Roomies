@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2E7D32</color>
+    <color name="primary_dark">#1B5E20</color>
+    <color name="secondary">#66BB6A</color>
+    <color name="accent">#A5D6A7</color>
+    <color name="background">#F8FAF8</color>
+    
+    <color name="white">#FFFFFF</color>
+    <color name="black">#1C1B1F</color>
+    <color name="grey_dark">#49454F</color>
+    <color name="grey_light">#E7E0EC</color>
+    <color name="grey_border">#CAC4D0</color>
+    
+    <color name="status_pending">#FDD835</color>
+    <color name="status_inprogress">#1E88E5</color>
+    <color name="status_resolved">#43A047</color>
+    <color name="status_failed">#E53935</color>
+    
+    <color name="skeleton_tint">#DFDFDF</color>
+    <color name="card_bg">#FFFFFF</color>
+</resources>
